@@ -3,9 +3,13 @@ PPS Self-Learning Assignment
 
 ## Student Details
 -Name : Shruti Patil
+
 -Roll number : 07
--course : programing through problem solving
+
+-Course : Programing through problem solving
+
 -Department : CSE
+
 -Academic Year : 2026-27
 
 ## programs
